@@ -1,0 +1,23 @@
+# Build outputs
+build/
+out/
+x64/
+Debug/
+Release/
+.vs/
+
+# IDE
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Compiled
+*.exe
+*.obj
+*.o
+*.out
+
+# OS
+.DS_Store
+Thumbs.db
