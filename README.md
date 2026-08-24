@@ -10,7 +10,7 @@
 
 | 目录 | 来源 | 内容 | 文件数 |
 |------|------|------|--------|
-| [cpp-code/](./cpp-code/) | C--_Code | C++ 核心代码：类与对象、STL、模板、排序/图算法、3个综合项目 | ~118 |
+| [cpp-code/](./cpp-code/) | C--_Code | C++ 核心代码：类与对象、STL、模板、排序/图算法、3个综合项目、手机运动信息管理系统 | ~128 |
 | [data-structures/](./data-structures/) | Data_Structures | 手写数据结构：线性表→树→图→排序→查找 | 35 |
 | [daily-review/](./daily-review/) | daily_review | 日常复习：线性表、栈队列、排序 + LeetCode 练习 | 13 |
 | [homewokes/](./homewokes/) | homewokes | 大学课程作业：6个实验 + 图书管理系统 | 30 |
